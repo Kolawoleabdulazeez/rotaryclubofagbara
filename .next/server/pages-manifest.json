@@ -1,6 +1,17 @@
 {
+  "/": "pages/index.html",
   "/_app": "pages/_app.js",
-  "/_error": "pages/_error.js",
   "/_document": "pages/_document.js",
-  "/": "pages/index.js"
+  "/_error": "pages/_error.js",
+  "/about": "pages/about.html",
+  "/contact": "pages/contact.html",
+  "/donate": "pages/donate.html",
+  "/events": "pages/events.html",
+  "/faq": "pages/faq.html",
+  "/membership": "pages/membership.html",
+  "/news": "pages/news.html",
+  "/news/[slug]": "pages/news/[slug].js",
+  "/projects": "pages/projects.html",
+  "/projects/[slug]": "pages/projects/[slug].js",
+  "/404": "pages/404.html"
 }

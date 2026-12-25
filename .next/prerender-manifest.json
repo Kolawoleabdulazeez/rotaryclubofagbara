@@ -1,0 +1,153 @@
+{
+  "version": 4,
+  "routes": {
+    "/news/new-president-investiture-2026": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/news/[slug]",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/news/new-president-investiture-2026.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/projects/back-to-school-project": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/projects/[slug]",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/back-to-school-project.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/projects/fire-station-solar-lighting": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/projects/[slug]",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/fire-station-solar-lighting.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/projects/idioke-maternity-equipping": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/projects/[slug]",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/idioke-maternity-equipping.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/projects/idioke-maternity-ward-renovation": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/projects/[slug]",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/idioke-maternity-ward-renovation.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/projects/interact-club-charter": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/projects/[slug]",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/interact-club-charter.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/projects/salvation-army-school-reconstruction": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/projects/[slug]",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/salvation-army-school-reconstruction.json",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    }
+  },
+  "dynamicRoutes": {
+    "/news/[slug]": {
+      "routeRegex": "^/news/([^/]+?)(?:/)?$",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/news/[slug].json",
+      "fallback": false,
+      "dataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/news/([^/]+?)\\.json$",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/projects/[slug]": {
+      "routeRegex": "^/projects/([^/]+?)(?:/)?$",
+      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/[slug].json",
+      "fallback": false,
+      "dataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/projects/([^/]+?)\\.json$",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    }
+  },
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "ec0f9e11277d4446ebd8a116c7299e9b",
+    "previewModeSigningKey": "1724d2fa34124c6e54c7ff0154e4d289b71f037d715123f8e4d2aba9d7eb9227",
+    "previewModeEncryptionKey": "ef1b8f78bdddf949c68f945727a92600c533ca36b8686a236b0e89902935a8b2"
+  }
+}

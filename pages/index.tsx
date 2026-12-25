@@ -39,7 +39,7 @@ export default function HomePage() {
       <ImpactStats />
       <ChristmasMessage />
       <MissionPreview />
-
+  
 <Reveal>
   <div className="max-w-[640px] mb-9">
     <span className="eyebrow">Featured Projects</span>

@@ -1,0 +1,20 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [],
+  "pages": {
+    "/projects": [
+      "static/chunks/3liu7ilb_alse.js",
+      "static/chunks/2920_x9awc4lc.js",
+      "static/chunks/turbopack-27u243h3tbor7.js"
+    ]
+  },
+  "ampFirstPages": [],
+  "rootMainFilesTree": {},
+  "pagesChunkGroupBootstrapParams": {
+    "/projects": {"otherChunks":["static/chunks/3liu7ilb_alse.js","static/chunks/2920_x9awc4lc.js"],"runtimeModuleIds":[10783,95423]}
+  },
+  "chunkLoadingGlobal": "TURBOPACK"
+}

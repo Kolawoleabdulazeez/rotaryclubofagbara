@@ -1,0 +1,11 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/pages/news/[slug].js")
+R.c("server/chunks/ssr/components_ui_ImagePlaceholder_tsx_12hsn4-4l8s0p._.js")
+R.c("server/chunks/ssr/_0mh3m8wuv1s8f._.js")
+R.c("server/chunks/ssr/lib_data_ts_11yn8_w0bb8il._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1yr-ggs2qhqvu._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1b9y7rw9ftex-._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1b6x2_vmwo70j._.js")
+R.c("server/chunks/ssr/public_RotaryLogoDesign_svg_0doc-67k6q8x4._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0jm9qkefjtkjm._.js")
+R.m(16871)
+module.exports=R.m(16871).exports
