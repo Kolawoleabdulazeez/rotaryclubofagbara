@@ -14,8 +14,13 @@ import { TiltCard } from "@/components/motion/TiltCard";
 import { motion } from "framer-motion";
 import MeetingRow from "@/components/events/MeetingRow";
 import AnnouncementModal from "@/components/ui/AnnouncementModal";
+import ChristmasMessage from "@/components/ui/ChristmasMessage";
 
 const slides = [
+    {
+    src: "/rotaryChristmas.jpeg",
+    alt: "Christmas message from Rotarian Philip Ebosele, President of the Rotary Club of Agbara",
+  },
   {
     src: "/100daysInOffice.png",
     mobileSrc: "/100daysInOffice.jpeg",
@@ -32,6 +37,7 @@ export default function HomePage() {
     <>
       <Hero />
       <ImpactStats />
+      <ChristmasMessage />
       <MissionPreview />
 
 <Reveal>
@@ -81,7 +87,7 @@ export default function HomePage() {
     </div>
   </Reveal>
 </section>
-      {/* <section className="py-14">
+      <section className="py-14">
         <div className="max-w-[640px] mb-9">
           <span className="eyebrow">In The News</span>
           <h2 className="font-display text-ink text-[2rem] mt-2.5">Latest from the club.</h2>
@@ -91,7 +97,7 @@ export default function HomePage() {
             <NewsCard key={n.slug} item={n} />
           ))}
         </div>
-      </section> */}
+      </section>
 
       <Testimonials />
       {/* <Sponsors /> */}
