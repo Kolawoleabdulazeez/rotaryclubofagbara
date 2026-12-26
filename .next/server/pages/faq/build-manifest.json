@@ -6,7 +6,7 @@
   "rootMainFiles": [],
   "pages": {
     "/faq": [
-      "static/chunks/0wz5saytyberq.js",
+      "static/chunks/298vmuq6_arl-.js",
       "static/chunks/2920_x9awc4lc.js",
       "static/chunks/turbopack-27u243h3tbor7.js"
     ]
@@ -14,7 +14,7 @@
   "ampFirstPages": [],
   "rootMainFilesTree": {},
   "pagesChunkGroupBootstrapParams": {
-    "/faq": {"otherChunks":["static/chunks/0wz5saytyberq.js","static/chunks/2920_x9awc4lc.js"],"runtimeModuleIds":[10783,24786]}
+    "/faq": {"otherChunks":["static/chunks/298vmuq6_arl-.js","static/chunks/2920_x9awc4lc.js"],"runtimeModuleIds":[10783,24786]}
   },
   "chunkLoadingGlobal": "TURBOPACK"
 }

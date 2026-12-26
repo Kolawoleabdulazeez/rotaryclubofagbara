@@ -101,16 +101,16 @@
       "routeKeys": {
         "nxtPslug": "nxtPslug"
       },
-      "dataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/news/([^/]+?)\\.json$",
-      "namedDataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/news/(?<nxtPslug>[^/]+?)\\.json$"
+      "dataRouteRegex": "^/_next/data/SUL_e53RcZXEjBzRJkYxG/news/([^/]+?)\\.json$",
+      "namedDataRouteRegex": "^/_next/data/SUL_e53RcZXEjBzRJkYxG/news/(?<nxtPslug>[^/]+?)\\.json$"
     },
     {
       "page": "/projects/[slug]",
       "routeKeys": {
         "nxtPslug": "nxtPslug"
       },
-      "dataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/projects/([^/]+?)\\.json$",
-      "namedDataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/projects/(?<nxtPslug>[^/]+?)\\.json$"
+      "dataRouteRegex": "^/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/([^/]+?)\\.json$",
+      "namedDataRouteRegex": "^/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/(?<nxtPslug>[^/]+?)\\.json$"
     }
   ],
   "rsc": {

@@ -7,7 +7,7 @@
       "compute": "static",
       "initialRevalidateSeconds": false,
       "srcRoute": "/news/[slug]",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/news/new-president-investiture-2026.json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/news/new-president-investiture-2026.json",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -23,7 +23,7 @@
       "compute": "static",
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/back-to-school-project.json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/back-to-school-project.json",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -39,7 +39,7 @@
       "compute": "static",
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/fire-station-solar-lighting.json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/fire-station-solar-lighting.json",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -55,7 +55,7 @@
       "compute": "static",
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/idioke-maternity-equipping.json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/idioke-maternity-equipping.json",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -71,7 +71,7 @@
       "compute": "static",
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/idioke-maternity-ward-renovation.json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/idioke-maternity-ward-renovation.json",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -87,7 +87,7 @@
       "compute": "static",
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/interact-club-charter.json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/interact-club-charter.json",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -103,7 +103,7 @@
       "compute": "static",
       "initialRevalidateSeconds": false,
       "srcRoute": "/projects/[slug]",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/salvation-army-school-reconstruction.json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/salvation-army-school-reconstruction.json",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -117,9 +117,9 @@
   "dynamicRoutes": {
     "/news/[slug]": {
       "routeRegex": "^/news/([^/]+?)(?:/)?$",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/news/[slug].json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/news/[slug].json",
       "fallback": false,
-      "dataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/news/([^/]+?)\\.json$",
+      "dataRouteRegex": "^/_next/data/SUL_e53RcZXEjBzRJkYxG/news/([^/]+?)\\.json$",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -131,9 +131,9 @@
     },
     "/projects/[slug]": {
       "routeRegex": "^/projects/([^/]+?)(?:/)?$",
-      "dataRoute": "/_next/data/Db-cwOvBiiahYwWe-fglR/projects/[slug].json",
+      "dataRoute": "/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/[slug].json",
       "fallback": false,
-      "dataRouteRegex": "^/_next/data/Db\\-cwOvBiiahYwWe\\-fglR/projects/([^/]+?)\\.json$",
+      "dataRouteRegex": "^/_next/data/SUL_e53RcZXEjBzRJkYxG/projects/([^/]+?)\\.json$",
       "allowHeader": [
         "host",
         "x-matched-path",

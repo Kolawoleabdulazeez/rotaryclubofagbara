@@ -4,18 +4,18 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import Link from "next/link";
 import RotaryLogoDesign from "../../public/RotaryLogoDesign.svg";
 import Image from "next/image";
-import { Instagram, Facebook } from "lucide-react";
+import { FaFacebookF, FaInstagram } from "react-icons/fa6";
 
 const socials = [
   {
     label: "Instagram",
     href: "https://instagram.com/rcagbara",
-    icon: Instagram,
+    icon: FaInstagram ,
   },
   {
     label: "Facebook",
     href: "https://facebook.com/RotaryClubOfAgbara",
-    icon: Facebook,
+    icon: FaFacebookF ,
   },
   {
     label: "Threads",
